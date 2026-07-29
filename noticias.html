@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Últimas noticias sobre JOGO, exposiciones, premios y eventos del artista Joaquín González">
+    <meta name="keywords" content="JOGO, noticias, arte, exposiciones, Joaquín González, eventos">
+    <title>JOGO - Noticias y Eventos</title>
+    <!-- Preload -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="assets/videos/hero-video.mp4" as="video">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h1 class="m-0">JOGO</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="obras.html">Obras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="colaboraciones.html">Colaboraciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="certificados.html">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prensa.html">Prensa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header con video de fondo -->
+    <header class="video-header">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline poster="assets/images/poster-index.jpg">
+            <source src="assets/videos/VID-20250310-WA0002.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+        <div class="header-content">
+            <h1 class="display-3 fade-in">Noticias</h1>
+            <p class="lead fs-3 fade-in delay-1">Mantente al día con las últimas novedades de JOGO</p>
+        </div>
+    </header>
+
+    <!-- Filtros de noticias -->
+    <section class="py-4 bg-light sticky-top filter-bar">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="d-flex flex-wrap justify-content-center">
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn active" data-filter="all">Todas</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="exposiciones">Exposiciones</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="prensa">En medios</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="eventos">Eventos</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Noticias -->
+    <section class="section py-5">
+        <div class="container">
+            <div class="row g-3" id="noticias-grid">
+                <!-- Noticia 1 - Exposición en Europa Press -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="prensa">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/europa-press.jpg" class="img-fluid rounded-start" alt="Publicación en Europa Press sobre JOGO" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/europa-press.jpg", "assets/images/europa-press-2.jpg"]'
+                                            data-title="JOGO en Europa Press">
+                                        <i class="fas fa-expand me-1"></i> Ver imagenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">En medios</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en Europa Press</h3>
+                                    <p class="card-text">Joaquín González y su obra JOGO han sido destacados en una publicación de Europa Press, resaltando su impacto en el mundo del arte contemporáneo.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+
+                <!-- Noticia 2 - Revelación de JOGO -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/jogo-revelacion.jpg" class="img-fluid rounded-start" alt="Revelación de la obra JOGO" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/jogo-revelacion.jpg" 
+                                            data-title="Revelación de JOGO">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Revelación de JOGO</h3>
+                                    <p class="card-text">¡Prepárate para la revelación más impactante en el mundo del arte y la decoración! JOGO fusiona elegancia y New Pop Art en una colección única.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 3 - Artículo en Elle Decoration -->
+                <div class="col-lg-6 col-md-12 noticia-item" data-category="prensa">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/Elle-decoration-2024.jpg" class="img-fluid rounded-start" alt="Artículo sobre JOGO en Elle Decoration" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/Elle-decoration-2024.jpg" 
+                                            data-title="Artículo en Elle Decoration">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">En medios</span>
+                                    </div>
+                                    <h3 class="h5 card-title">New Pop Art y Joaquín González</h3>
+                                    <p class="card-text">Descubre cómo Joaquín González y su obra JOGO están redefiniendo el New Pop Art con esculturas que fusionan elegancia y audacia.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 3 - Exposición Life in Colour -->
+                <div class="col-lg-6 col-md-12 noticia-item" data-category="prensa">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/life-in-colour.jpg" class="img-fluid rounded-start" alt="Artículo sobre JOGO en Elle Decoration" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/life-in-colour.jpg"
+                                            data-title="Exposición Life in Colour">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">Exposición</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Life in Colour</h3>
+                                    <p class="card-text">Joaquín González presenta su exposición "Life in Colour", una celebración del arte vibrante y lleno de vida que define su obra.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Noticia 18 - JOGO en Televisión Española -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="prensa">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/jogo-tve-entrevista.jpg" class="img-fluid rounded-start" alt="Joaquín González en Televisión Española" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images="assets/images/jogo-tve-entrevista.jpg"
+                                            data-title="Joaquín González en Televisión Española - Mayo 2024">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">En medios</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en el programa cultural de TVE</h3>
+                                    <p class="card-text">Joaquín González fue invitado al prestigioso programa cultural de Televisión Española para hablar sobre su obra JOGO y el movimiento New Pop Art. Durante la entrevista, el artista explicó su proceso creativo y mostró algunas de sus piezas más icónicas, que han revolucionado el arte contemporáneo español.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <!-- Noticia 7 - Gala Solidaria -->
+                <div class="col-lg-6 col-md-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container position-relative">
+                                    <img src="assets/images/Gala-solidaria-de-la-infancia-sin-fronteras-2024.jpg" class="card-img-top" alt="JOGO en Gala Solidaria" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/Gala-solidaria-de-la-infancia-sin-fronteras-2024.jpg" 
+                                            data-title="Gala Solidaria">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Gala Solidaria Infancia Sin Fronteras</h3>
+                                    <p class="card-text">Joaquín González participó en la Gala Solidaria "Infancia Sin Fronteras", apoyando una causa noble con su arte.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Noticia 11 - Exposición de Arte Abstracto -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="exposiciones">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/abstract-art.jpg" class="img-fluid rounded-start" alt="Exposición de Arte Abstracto de JOGO" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/abstract-art.jpg" 
+                                            data-title="Exposición de Arte Abstracto">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-info">Exposición</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Exposición de Arte Abstracto</h3>
+                                    <p class="card-text">Joaquín González y su obra JOGO forman parte de una exposición que celebra el arte abstracto junto a otros grandes artistas como Joan Miró y Joaquín Capa. La muestra destaca la evolución de la abstracción en diferentes disciplinas artísticas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Noticia 6 - ARTIST 360 2023 -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/Artist-360-2023.jpg" class="img-fluid rounded-start" alt="JOGO en ARTIST 360 2023" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/Artist-360-2023.jpg" 
+                                            data-title="ARTIST 360">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en ARTIST 360 2023</h3>
+                                    <p class="card-text">Joaquín González participa en ARTIST 360, el innovador espacio que fusiona arte y tecnología. JOGO presenta una instalación interactiva que redefine los límites entre la escultura tradicional y las experiencias digitales inmersivas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 9 - Presentación en Art Basel Miami -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/jogo-art-basel.jpg" class="img-fluid rounded-start" alt="JOGO en Art Basel Miami" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/jogo-art-basel.jpg", "assets/images/art-basel-miami.jpg"]'
+                                            data-title="Presentación de JOGO en Art Basel Miami">
+                                        <i class="fas fa-expand me-1"></i> Ver imagenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Presentación de JOGO en Art Basel Miami</h3>
+                                    <p class="card-text">Joaquín González presenta su obra JOGO en Art Basel Miami, una evocación del universo infantil interpretada en su madurez artística. JOGO invita a través de la forma y el color a un viaje sensorial que conecta con nuestra esencia más pura.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 8 - Evento en La Moraleja -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/moraleja-event.jpg" class="img-fluid rounded-start" alt="Evento de JOGO en La Moraleja" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/moraleja-event.jpg", "assets/images/moraleja-green-2023.jpg", "assets/images/reen-green.jpg"]' 
+                                            data-title="Evento en La Moraleja">
+                                        <i class="fas fa-expand me-1"></i> Ver imágenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Evento en La Moraleja</h3>
+                                    <p class="card-text">Joaquín González participó en un evento exclusivo en La Moraleja, donde presentó sus obras más recientes y compartió su visión artística bajo el lema <em>"Porque en la sencillez está la belleza"</em>.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 10 - Gráfico de Arte -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="prensa">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/grafico-arte.jpg" class="img-fluid rounded-start" alt="Gráfico de Arte sobre JOGO" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/grafico-arte.jpg" 
+                                            data-title="Gráfico de Arte">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">En medios</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Gráfico de Arte</h3>
+                                    <p class="card-text">Un análisis visual de las tendencias artísticas actuales, incluyendo la obra de Joaquín González y su impacto en el New Pop Art. El estudio destaca cómo JOGO fusiona elegancia y audacia en sus creaciones.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 17 - Evento en La Moraleja 2021 -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/moraleja-2021.jpg" class="img-fluid rounded-start" alt="Evento de JOGO en La Moraleja 2021" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/moraleja-2021.jpg", "assets/images/moraleja-2021-2.jpg", "assets/images/moraleja-2021-3.jpg", "assets/images/moraleja-2021-4.jpg"]' 
+                                            data-title="Joaquín González en La Moraleja - Abril 2021 (Fotografía: Lola Rodríguez de C.)">
+                                        <i class="fas fa-expand me-1"></i> Ver imagenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Evento Exclusivo en La Moraleja</h3>
+                                    <p class="card-text">Joaquín González participó en un evento exclusivo en La Moraleja, donde presentó sus obras más destacadas. La crónica visual del evento fue realizada por Lola Rodríguez de C., capturando la esencia del arte de JOGO en este prestigioso entorno.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 12 - ARTIST 360 2024 -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/Artist-360-2024.jpg" class="img-fluid rounded-start" alt="JOGO en ARTIST 360 2024" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/Artist-360-2024.jpg", "assets/images/Artist-360-2024-2.jpg", "assets/images/Artist-360-2024-3.jpg", "assets/images/Artist-360-2024-4.jpg"]' 
+                                            data-title="ARTIST 360">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en ARTIST 360 2024</h3>
+                                    <p class="card-text">Joaquín González participa en ARTIST 360, el innovador espacio que fusiona arte y tecnología. JOGO presenta una instalación interactiva que redefine los límites entre la escultura tradicional y las experiencias digitales inmersivas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 13 - Participación en FAIM 2023 -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/faim-2023.jpg" class="img-fluid rounded-start" alt="JOGO en FAIM 2023" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/faim-2023.jpg", "assets/images/faim-2023-2.jpg"]' 
+                                            data-title="Participación en FAIM 2023">
+                                        <i class="fas fa-expand me-1"></i> Ver imágenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en FAIM 2023</h3>
+                                    <p class="card-text">Joaquín González participó como artista destacado en FAIM 2023 (Feria de Arte Independiente de Madrid), donde presentó su serie limitada "JOGO Collection" recibiendo el reconocimiento de la crítica especializada.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Noticia 15 - Entrega de JOGO en Abadía Retuerta -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="eventos">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/entrega-de-jogo-en-Abadia-retuerta.jpg" class="img-fluid rounded-start" alt="Entrega de JOGO en Abadía Retuerta" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-images='["assets/images/entrega-de-jogo-en-Abadia-retuerta.jpg", "assets/images/entrega-de-jogo-en-Abadia-retuerta-2.jpg", "assets/images/entrega-de-jogo-en-Abadia-retuerta-3.jpg"]' 
+                                            data-title="Entrega de JOGO en Abadía Retuerta">
+                                        <i class="fas fa-expand me-1"></i> Ver imágenes
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Evento</span>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en Abadía Retuerta</h3>
+                                    <p class="card-text">Ceremonia de entrega de la obra JOGO en el exclusivo entorno de Abadía Retuerta LeDomaine. La escultura fue instalada permanentemente en los jardines de la abadía, fusionando arte contemporáneo con el patrimonio histórico del siglo XII.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 16 - Exposición de Arte Textual -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="exposiciones">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/arte-texto-decorativo.jpg" class="img-fluid rounded-start" alt="Exposición de Arte Textual de JOGO" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/arte-texto-decorativo.jpg" 
+                                            data-title="Exposición de Arte Textual">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-info">Exposición</span>
+                                    </div>
+                                    <h3 class="h5 card-title">Exposición de Arte Textual</h3>
+                                    <p class="card-text">Joaquín González presenta su innovadora serie de obras textuales que exploran la relación entre diseño, historia y arte contemporáneo. Esta pieza forma parte de una colección limitada que fusiona caligrafía artística con elementos escultóricos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noticia 17 - Exposición en Hotel Real de Santander -->
+                <div class="col-lg-6 col-12 noticia-item" data-category="exposiciones">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <video class="img-fluid rounded-start" style="height: 100%; object-fit: cover;" poster="assets/images/Hotel-Real.jpg" muted loop controls>
+                                        <source src="assets/videos/VID-20250313-WA0001.mp4" type="video/mp4">
+                                        Tu navegador no soporta el elemento de video.
+                                    </video>
+                                    <button class="btn btn-sm btn-primary view-video-btn" 
+                                            data-video="assets/videos/VID-20250313-WA0001.mp4"
+                                            data-title="Exposición en Hotel Real de Santander">
+                                        <i class="fas fa-expand me-1"></i> Ver video
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-info">Exposición</span>
+                                        <small class="text-muted">Marzo 2024</small>
+                                    </div>
+                                    <h3 class="h5 card-title">Exposición en Hotel Real de Santander</h3>
+                                    <p class="card-text">Joaquín González presenta su obra JOGO en una exclusiva exposición en el emblemático Hotel Real de Santander. La muestra fusiona arte contemporáneo con el entorno arquitectónico histórico del hotel, creando un diálogo único entre tradición y modernidad.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="m-0">JOGO</p>
+                    <p>Arte contemporáneo que fusiona tradición y modernidad en cada pieza única.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50">Inicio</a></li>
+                        <li class="mb-2"><a href="obras.html" class="text-white-50">Obras</a></li>
+                        <li class="mb-2"><a href="biografia.html" class="text-white-50">Biografía</a></li>
+                        <li class="mb-2"><a href="noticias.html" class="text-white-50">Noticias</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="colaboraciones.html" class="text-white-50">Colaboraciones</a></li>
+                        <li class="mb-2"><a href="certificados.html" class="text-white-50">Certificados</a></li>
+                        <li class="mb-2"><a href="prensa.html" class="text-white-50">Prensa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2023 JOGO - Arte y Diseño</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <!-- Custom JS -->
+    <script src="scripts.js"></script>
+    <!-- Filtros de noticias -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const noticiaItems = document.querySelectorAll('.noticia-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remover active de todos los botones
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Añadir active al botón clickeado
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    noticiaItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

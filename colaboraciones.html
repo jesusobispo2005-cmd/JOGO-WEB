@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Colaboraciones de JOGO en proyectos de arquitectura, diseño interior y arte público con estudios y marcas internacionales.">
+    <meta name="keywords" content="JOGO, colaboraciones, arquitectura, diseño, arte público, Joaquín González">
+    <title>JOGO - Colaboraciones y Proyectos</title>
+    <!-- Preload -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="assets/videos/hero-video.mp4" as="video">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h1 class="m-0">JOGO</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="obras.html">Obras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="colaboraciones.html">Colaboraciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="certificados.html">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prensa.html">Prensa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header con video de fondo -->
+    <header class="video-header">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline poster="assets/images/poster-index.jpg">
+            <source src="assets/videos/VID-20250310-WA0002.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+        <div class="header-content">
+            <h1 class="display-3 fade-in">Colaboraciones</h1>
+            <p class="lead fs-3 fade-in delay-1">Descubre nuestros proyectos en arquitectura y diseño</p>
+        </div>
+    </header>
+
+    <!-- Filtros -->
+    <section class="py-4 bg-light sticky-top filter-bar">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="d-flex flex-wrap justify-content-center">
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn active" data-filter="all">Todas</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="joyeria">Diseño de Joyería</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="industrial">Diseño Industrial</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="publico">Arte Público</button>
+                        <button class="btn btn-outline-dark mx-1 mb-2 filter-btn" data-filter="exposicion">Exposición</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Colaboraciones -->
+    <section class="section py-5">
+        <div class="container">
+            <div class="row g-4" id="colaboraciones-grid">
+                <!-- Colaboración 1 - Niloofar Jewellery -->
+                <div class="col-lg-6 col-12 colaboracion-item" data-category="joyeria">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/niloofar-jewellery.jpg" class="img-fluid rounded-start" alt="Colaboración con Niloofar Jewellery" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/niloofar-jewellery.jpg" 
+                                            data-title="Colaboración con Niloofar Jewellery">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-warning text-dark">Diseño de Joyería</span>
+                                        <small class="text-muted">2023</small>
+                                    </div>
+                                    <h3 class="h5 card-title">Niloofar Jewellery</h3>
+                                    <h4 class="h6 text-muted mb-3">Dubái, Emiratos Árabes Unidos</h4>
+                                    <p class="card-text">Colaboración exclusiva con la prestigiosa firma de joyería de lujo Niloofar, donde las esculturas JOGO inspiraron una colección limitada de piezas en oro y diamantes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Colaboración 2 - NICO Design -->
+                <div class="col-lg-6 col-12 colaboracion-item" data-category="industrial">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/nico-jogo.jpg" class="img-fluid rounded-start" alt="Colaboración con NICO Design" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/nico-jogo.jpg" 
+                                            data-title="Colaboración con NICO Design">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-success">Diseño Industrial</span>
+                                        <small class="text-muted">2021</small>
+                                    </div>
+                                    <h3 class="h5 card-title">NICO Design</h3>
+                                    <p class="card-text">Colaboración con el estudio de diseño industrial NICO en una serie limitada de muebles que incorporan elementos escultóricos de JOGO.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Colaboración 3 - David Bardia -->
+                <div class="col-lg-6 col-12 colaboracion-item" data-category="exposicion">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/david-bardía.jpg" class="img-fluid rounded-start" alt="Colaboración con David Bardia" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/david-bardía.jpg" 
+                                            data-title="Colaboración con David Bardia">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-primary">Exposición</span>
+                                        <small class="text-muted">2019</small>
+                                    </div>
+                                    <h3 class="h5 card-title">David Bardia</h3>
+                                    <h4 class="h6 text-muted mb-3">Galerista y curador</h4>
+                                    <p class="card-text">Colaboración con el reconocido galerista y curador David Bardia para la exposición "Formas Contemporáneas" en su galería de arte, donde se integraron esculturas JOGO con obras de artistas emergentes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Colaboración 4 - Ayuntamiento de Torrejón -->
+                <div class="col-lg-6 col-12 colaboracion-item" data-category="publico">
+                    <div class="card h-100 news-card horizontal-layout">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <div class="card-img-container h-100 position-relative">
+                                    <img src="assets/images/ayuntamiento-de-Torrejón-2022.jpg" class="img-fluid rounded-start" alt="Colaboración de JOGO con Ayuntamiento de Torrejón de Ardoz" loading="lazy">
+                                    <button class="btn btn-sm btn-primary view-image-btn" 
+                                            data-image="assets/images/ayuntamiento-de-Torrejón-2022.jpg" 
+                                            data-title="Colaboración con Ayuntamiento de Torrejón de Ardoz 2022">
+                                        <i class="fas fa-expand me-1"></i> Ver imagen
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body d-flex flex-column h-100">
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="badge bg-success">Arte Público</span>
+                                        <small class="text-muted">Octubre 2022</small>
+                                    </div>
+                                    <h3 class="h5 card-title">JOGO en Torrejón de Ardoz</h3>
+                                    <p class="card-text">El Ayuntamiento de Torrejón de Ardoz seleccionó la obra de Joaquín González para su programa de arte público 2022. La escultura "JOGO" se exhibió en la Plaza Mayor como parte de la iniciativa cultural municipal.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="m-0">JOGO</p>
+                    <p>Arte contemporáneo que fusiona tradición y modernidad en cada pieza única.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50">Inicio</a></li>
+                        <li class="mb-2"><a href="obras.html" class="text-white-50">Obras</a></li>
+                        <li class="mb-2"><a href="biografia.html" class="text-white-50">Biografía</a></li>
+                        <li class="mb-2"><a href="noticias.html" class="text-white-50">Noticias</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="colaboraciones.html" class="text-white-50">Colaboraciones</a></li>
+                        <li class="mb-2"><a href="certificados.html" class="text-white-50">Certificados</a></li>
+                        <li class="mb-2"><a href="prensa.html" class="text-white-50">Prensa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2023 JOGO - Arte y Diseño</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <!-- Custom JS -->
+    <script src="scripts.js"></script>
+    
+    <!-- Filtros de colaboraciones - Versión mejorada -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const colaboracionItems = document.querySelectorAll('.colaboracion-item');
+            
+            // Mapeo de categorías exacto
+            const categoryMap = {
+                'joyeria': ['joyeria', 'joyería'],
+                'industrial': ['industrial'],
+                'publico': ['publico', 'público'],
+                'exposicion': ['exposicion', 'exposición']
+            };
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remover active de todos los botones
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Añadir active al botón clickeado
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    colaboracionItems.forEach(item => {
+                        if (filterValue === 'all') {
+                            item.style.display = 'block';
+                            return;
+                        }
+
+                        const itemCategory = item.getAttribute('data-category');
+                        const badgeText = item.querySelector('.badge').textContent.toLowerCase();
+                        
+                        // Verificar si coincide con el filtro seleccionado
+                        const shouldShow = categoryMap[filterValue].some(cat => 
+                            itemCategory.includes(cat) || 
+                            badgeText.includes(cat)
+                        );
+
+                        item.style.display = shouldShow ? 'block' : 'none';
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Certificados de Autenticidad de JOGO. Garantía de originalidad y procedencia para cada obra de arte de Joaquín González.">
+    <meta name="keywords" content="JOGO, certificados, autenticidad, arte original, Joaquín González, esculturas">
+    <title>JOGO - Certificados de Autenticidad</title>
+    <!-- Preload -->
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="assets/videos/hero-video.mp4" as="video">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h1 class="m-0">JOGO</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="obras.html">Obras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="colaboraciones.html">Colaboraciones</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="certificados.html">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prensa.html">Prensa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header con video de fondo -->
+    <header class="video-header">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline poster="assets/images/poster-index.jpg">
+            <source src="assets/videos/VID-20250310-WA0002.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+        <div class="header-content">
+            <h1 class="display-3 fade-in">Certificados de Autenticidad</h1>
+            <p class="lead fs-3 fade-in delay-1">Garantía de autenticidad y calidad en cada obra de arte</p>
+        </div>
+    </header>
+    
+    <!-- Sección de Certificados -->
+    <section class="section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="shadow-lg rounded overflow-hidden">
+                        <img src="assets/images/certificado.jpg" class="img-fluid" alt="Certificado de Autenticidad JOGO" loading="lazy">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 mb-4">Autenticidad Garantizada</h2>
+                    <p>Cada escultura de JOGO viene acompañada de un <strong>Certificado de Autenticidad</strong> que garantiza su origen y calidad como una obra de arte genuina. Este documento es tu garantía de que estás adquiriendo una pieza original creada por Joaquín González.</p>
+                    
+                    <div class="my-4">
+                        <h3 class="h5">Qué incluye cada certificado:</h3>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Nombre de la obra:</strong> Título único de la escultura</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Fecha de creación:</strong> Año de fabricación</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Número de serie:</strong> Identificador único</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Firma del artista:</strong> Firma autógrafa de Joaquín González</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> <strong>Descripción técnica:</strong> Materiales y dimensiones</li>
+                            <li><i class="fas fa-check-circle text-primary me-2"></i> <strong>Fotografía de la obra:</strong> Imagen de referencia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Modal de Verificación -->
+    <div class="modal fade" id="verificar-obra" tabindex="-1" aria-labelledby="verificarObraLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="verificarObraLabel">Verificar Autenticidad</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="numero-serie" class="form-label">Número de Serie</label>
+                            <input type="text" class="form-control" id="numero-serie" placeholder="Ej: JOGO-2023-025" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="codigo-verificacion" class="form-label">Código de Verificación</label>
+                            <input type="text" class="form-control" id="codigo-verificacion" placeholder="Ej: XK5J9P2M" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email-verificacion" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email-verificacion" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Verificar Obra</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <p class="small text-muted mb-0">¿Problemas para verificar? <a href="contacto.html">Contáctanos</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <!-- Footer -->
+   <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <p class="m-0">JOGO</p>
+                <p>Arte contemporáneo que fusiona tradición y modernidad en cada pieza única.</p>
+                <div class="social-links mt-4">
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <h5 class="mb-3">Explorar</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-white-50">Inicio</a></li>
+                    <li class="mb-2"><a href="obras.html" class="text-white-50">Obras</a></li>
+                    <li class="mb-2"><a href="biografia.html" class="text-white-50">Biografía</a></li>
+                    <li class="mb-2"><a href="noticias.html" class="text-white-50">Noticias</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <h5 class="mb-3">Explorar</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="colaboraciones.html" class="text-white-50">Colaboraciones</a></li>
+                    <li class="mb-2"><a href="certificados.html" class="text-white-50">Certificados</a></li>
+                    <li class="mb-2"><a href="prensa.html" class="text-white-50">Prensa</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <hr class="my-4 bg-secondary">
+        <div class="row">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0">&copy; 2023 JOGO - Arte y Diseño</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="scripts.js"></script>
+</body>
+</html>

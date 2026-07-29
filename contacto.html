@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con JOGO - Arte y Diseño. Estamos disponibles para consultas, colaboraciones y cualquier información sobre nuestras obras y exposiciones.">
+    <title>Contacto - JOGO Arte y Diseño</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h1 class="m-0">JOGO</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="obras.html">Obras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="biografia.html">Biografía</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="colaboraciones.html">Colaboraciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="certificados.html">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="prensa.html">Prensa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header con video de fondo -->
+    <header class="video-header">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline poster="assets/images/poster-index.jpg">
+            <source src="assets/videos/VID-20250310-WA0002.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+        <div class="header-content">
+            <h1 class="display-3 fade-in">Contacto</h1>
+            <p class="lead fs-3 fade-in delay-1">Conecta con el arte de JOGO</p>
+        </div>
+    </header>
+
+    <!-- Sección de Contacto - FORMULARIO CENTRADO -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-6">
+                    <div class="contact-form p-4 p-lg-5 bg-white shadow-sm rounded">
+                        <h2 class="mb-4 text-center fw-light">ENVÍANOS UN MENSAJE</h2>
+                        
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <label for="name" class="form-label small text-uppercase text-muted">Nombre completo*</label>
+                                    <input type="text" class="form-control" id="name" name="Nombre" required>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="email" class="form-label small text-uppercase text-muted">Email*</label>
+                                    <input type="email" class="form-control" id="email" name="Email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="phone" class="form-label small text-uppercase text-muted">Teléfono</label>
+                                <input type="tel" class="form-control" id="phone" name="Teléfono">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="subject" class="form-label small text-uppercase text-muted">Asunto*</label>
+                                <select class="form-select" id="subject" name="Asunto" required>
+                                    <option value="" selected disabled>Seleccione un tema</option>
+                                    <option value="Consulta general">Consulta general</option>
+                                    <option value="Información sobre exposiciones">Información sobre exposiciones</option>
+                                    <option value="Propuesta de colaboración">Colaboraciones</option>
+                                    <option value="Prensa y medios">Prensa</option>
+                                    <option value="Otros">Otros</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="message" class="form-label small text-uppercase text-muted">Mensaje*</label>
+                                <textarea class="form-control" id="message" name="Mensaje" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                ENVIAR MENSAJE <i class="ms-2 fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="m-0">JOGO</p>
+                    <p>Arte contemporáneo que fusiona tradición y modernidad en cada pieza única.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50">Inicio</a></li>
+                        <li class="mb-2"><a href="obras.html" class="text-white-50">Obras</a></li>
+                        <li class="mb-2"><a href="biografia.html" class="text-white-50">Biografía</a></li>
+                        <li class="mb-2"><a href="noticias.html" class="text-white-50">Noticias</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-3">Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="colaboraciones.html" class="text-white-50">Colaboraciones</a></li>
+                        <li class="mb-2"><a href="certificados.html" class="text-white-50">Certificados</a></li>
+                        <li class="mb-2"><a href="prensa.html" class="text-white-50">Prensa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2023 JOGO - Arte y Diseño</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script para el formulario de contacto -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validar campos requeridos
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !subject || !message) {
+                alert('Por favor complete todos los campos requeridos.');
+                return;
+            }
+            
+            // Codificar los valores para URL
+            const encodedName = encodeURIComponent(name);
+            const encodedEmail = encodeURIComponent(email);
+            const encodedPhone = encodeURIComponent(document.getElementById('phone').value);
+            const encodedSubject = encodeURIComponent(subject);
+            const encodedMessage = encodeURIComponent(message);
+            
+            // Crear el cuerpo del correo
+            const body = `Nombre: ${encodedName}%0AEmail: ${encodedEmail}%0ATeléfono: ${encodedPhone}%0A%0AMensaje:%0A${encodedMessage}`;
+            
+            // Abrir Gmail con los datos del formulario
+            window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=JOGOART@jogoar.com&su=${encodedSubject}&body=${body}`, '_blank');
+            
+            // Mostrar mensaje de confirmación
+            alert('Se abrirá Gmail para enviar tu mensaje. Por favor, completa el envío desde allí.');
+            
+            // Opcional: Resetear el formulario
+            this.reset();
+        });
+    </script>
+</body>
+</html>
